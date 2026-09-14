@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0217-contains-duplicate) |
 | [0303-range-sum-query-immutable](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0303-range-sum-query-immutable) |
 | [2574-left-and-right-sum-differences](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/2574-left-and-right-sum-differences) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0217-contains-duplicate) |
 | [1796-second-largest-digit-in-a-string](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/1796-second-largest-digit-in-a-string) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -86,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0177-nth-highest-salary) |
 | [0178-rank-scores](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0178-rank-scores) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
