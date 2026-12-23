@@ -69,11 +69,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0125-valid-palindrome) |
 | [0234-palindrome-linked-list](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0234-palindrome-linked-list) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0345-reverse-vowels-of-a-string) |
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0125-valid-palindrome) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/0345-reverse-vowels-of-a-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/1796-second-largest-digit-in-a-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sakshisinha15/DSAPRACTICE/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
